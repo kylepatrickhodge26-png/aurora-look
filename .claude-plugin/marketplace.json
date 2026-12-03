@@ -1,0 +1,5 @@
+{
+  "name": "aurora-look",
+  "owner": { "name": "kylepatrickhodge26-png" },
+  "plugins": [{ "name": "aurora-look", "source": "./" }]
+}
